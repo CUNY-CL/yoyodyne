@@ -8,7 +8,7 @@ version = "0.5.28"
 description = "Small-vocabulary neural sequence-to-sequence models"
 license = "Apache-2.0"
 readme = "README.md"
-requires-python = ">=3.11,<=3.15"
+requires-python = ">=3.11,<3.16"
 authors = [
     { name = "Adam Wiemerslage" },
     { name = "Kyle Gorman", email = "kylebgorman@gmail.com" },
